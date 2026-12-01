@@ -31,7 +31,7 @@ public class AccountView extends Application {
                 double amount = Double.parseDouble(input);
                 if (amount > 0) {
                     messageLabel.setText("Deposit request submitted for: BWP " + amount);
-                    // Note: In Week 6, this will call the Controller instead of direct model updates!
+                    
                 } else {
                     messageLabel.setText("Please enter a positive amount.");
                 }
